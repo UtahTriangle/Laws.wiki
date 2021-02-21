@@ -2,8 +2,8 @@
 
 ## Defined Responsibilities
 
-> The President of our Chapter shall lead the Brothers of our Chapter in executing our Chapter's cause and pursuance of long-term visions and resolutions for our Chapter.
-> 
+The President of our Chapter shall lead the Brothers of our Chapter in executing our Chapter's cause and pursuance of long-term visions and resolutions for our Chapter.
+
 > Our President shall lead our Chapter in its commitments and activities alongside the other members of the Executive Board.
 > 
 > Our President shall provide direction and assistance to each Executive Officer in the execution of their respective responsibilities and projects.
