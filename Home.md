@@ -41,14 +41,14 @@ There are many defined roles that individuals can have in or surrounding our cha
 ### Chapter Leadership
 
 * Executive Team
-    - President
-    - Vice President
-    - Administrator
-    - Treasurer
-    - Fraternal Officer
-    - External Officer
-    - Recruitment Officer
-    - Member Educator
+    - [President](Chapter President)
+    - [Vice President](Chapter Vice President)
+    - [Administrator](Chapter Administrator)
+    - [Treasurer](Chapter Treasurer)
+    - [Fraternal Officer](Chapter Fraternal Officer)
+    - [External Officer](Chapter External Officer)
+    - [[Recruitment Officer](Chapter Recruitment Officer)
+    - [Member Educator](Chapter Member Educator)
 * Judicial Board
 * Academic Counselor
 
