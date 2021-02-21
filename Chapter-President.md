@@ -1,7 +1,5 @@
 # Chapter President
 
-## Definition
-
 The Utah Triangle Constitution defined the role of Chapter President in the following terms:
 
 > The President of our Chapter shall lead the Brothers of our Chapter in executing our Chapter's cause and pursuance of long-term visions and resolutions for our Chapter.
