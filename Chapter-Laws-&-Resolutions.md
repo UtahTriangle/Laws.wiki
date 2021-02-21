@@ -2,10 +2,6 @@ In November of 2020, Utah Triangle ratified a Constitution that dictates how the
 
 In addition to the Constitution, our Chapter also has Resolutions. Resolutions get into the particulars of our Chapter's operations and provide our Chapter more short-term direction. These are created, changed, or removed by a **simple majority vote (1/2)** of Chapter Members, unless otherwise specified by the Resolution.
 
-# Constitution & Resolutions Guide
-
-This should serve as a general guideline for how to write in the same style as a Constitutional clause or Resolution.
-
 ## Constitutional Writing
 
 The Constitution for our Chapter is meant to define a skeleton structure for how we operate. There are, generally, three Articles to the Constitution:
