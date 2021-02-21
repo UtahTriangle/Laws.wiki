@@ -60,7 +60,7 @@ There are many defined roles that individuals can have in or surrounding our cha
 
 ## Projects & Resolutions
 
-* Chapter Laws & Resolutions
+* [[Chapter Laws & Resolutions]]
 * Digital House
 * Organizational Partnerships
 * Chapter Website
