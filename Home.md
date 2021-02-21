@@ -33,8 +33,8 @@ There are many defined roles that individuals can have in or surrounding our cha
 
 ### Chapter Membership
 
-* Active Membership
-* Alumni Membership
+* Active Members
+* Alumni Members
 * New Members
 * Chapter Honorary
 
