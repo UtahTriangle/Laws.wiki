@@ -1,7 +1,7 @@
 # Chapter Vice President
 
-> The Utah Triangle Constitution defined the role of Chapter President in the following terms:
-> 
+The Utah Triangle Constitution defines the role of Chapter President in the following terms:
+
 > The Vice President of our Chapter shall assist the President in the execution of our Chapter's cause and pursuance of long-term visions and resolutions for our Chapter.
 > 
 > Our Vice President shall, alongside our Chapter President and Fraternal Officer, work to align the vision and cause of our Chapter with the precepts of the Fraternity as set forth in the Ritual.
