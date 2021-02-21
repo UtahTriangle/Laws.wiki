@@ -1,4 +1,4 @@
-# Welcome to the Utah Triangle Redbook!
+# Welcome to the Utah Triangle Wiki!
 
 Congratulations on finding the source of all knowledge about Utah Triangle! The purpose of the Redbook is to document all the details of how Utah Triangle operates. Here, you'll find details about the mission of our Chapter, the ins-and-outs of Chapter roles, and the projects and resolutions that bring our Chapter together to build something great for our Brothers and community!
 
