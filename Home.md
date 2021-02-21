@@ -35,7 +35,7 @@ There are many defined roles that individuals can have in or surrounding our cha
 
 * Active Membership
 * Alumni Membership
-* New Members / Chapter Pledges
+* New Members
 * Chapter Honorary
 
 ### Chapter Leadership
