@@ -1,6 +1,6 @@
 # Welcome to the Utah Triangle Wiki!
 
-Congratulations on finding the source of all knowledge about Utah Triangle! The purpose of the Redbook is to document all the details of how Utah Triangle operates. Here, you'll find details about the mission of our Chapter, the ins-and-outs of Chapter roles, and the projects and resolutions that bring our Chapter together to build something great for our Brothers and community!
+Congratulations on finding the source of all knowledge about Utah Triangle! The purpose of the Redbook Wiki is to document all the details of how Utah Triangle operates. Here, you'll find details about the mission of our Chapter, the ins-and-outs of Chapter roles, and the projects that bring our Chapter together to build something great for our Brothers and community!
 
 ## Our Cause
 
@@ -27,41 +27,49 @@ To achieve this mission, every member of Utah Triangle agrees to follow the core
 
 Utah Triangle's primary approach to our Cause and Ethics have been to build up the world around us and, in doing so, build ourselves into better individuals.
 
-## Chapter Roles
+## Redbook Pages
 
-There are many defined roles that individuals can have in or surrounding our chapter:
+### Membership
 
-### Chapter Membership
+* [New Member](New-Member.md)
+* [Active Member](Active-Member.md)
+* [Alumni Member](Alumni-Member.md)
+* [Chapter Honorary](Chapter-Honorary.md)
 
-* Active Members
-* Alumni Members
-* New Members
-* Chapter Honorary
-
-### Chapter Leadership
+### Leadership
 
 * Executive Team
-    - [[Chapter President]]
-    - [[Chapter Vice President]]
-    - [[Chapter Administrator]]
-    - [[Chapter Treasurer]]
-    - [[Chapter Fraternal Officer]]
-    - [[Chapter External Officer]]
-    - [[Chapter Recruitment Officer]]
-    - [[Chapter Member Educator]]
-* Judicial Board
-* Academic Counselor
+    - [President](President.md)
+    - [Vice President](Vice-President.md)
+    - [Administrator](Administrator.md)
+    - [Treasurer](Treasurer.md)
+    - [Fraternal Officer](Fraternal-Officer.md)
+    - [External Officer](External-Officer.md)
+    - [Recruitment Officer](Recruitment-Officer.md)
+    - [Member Educator](Member-Educator.md)
+* [Judicial Board](Judicial-Board.md)
+* [Academic Counselor](Academic-Counselor.md)
 
-### Advisory Positions
+### Advisors
 
 * Alumni Advisor
-* Greek Advisor
-* National Advisor
+    - [Leadership Advisor](Leadership-Advisor.md)
+    - [Organizational Advisor](Organizational-Advisor.md)
+    - [Academic Advisor](Academic-Advisor.md)
+    - [Event Advisor](Event-Advisor.md)
+* [Greek Advisor](Greek-Advisor.md)
+* [National Advisor](National-Advisor.md)
 
-## Projects & Resolutions
+## Projects
 
-* [[Chapter Laws and Resolutions]]
-* Digital House
-* Organizational Partnerships
-* Chapter Website
-* Leadership Training
+* [Chapter Laws and Resolutions](Chapter-Laws-and-Resolutions.md)
+* [Triangle Redbook](Triangle-Redbook.md)
+* [Executive Teams](Executive-Teams.md)
+* [Partnerships](Partnerships.md)
+* [Chapter Website](Chapter-Website.md)
+* [Leadership Training](Leadership-Training.md)
+* [Digital House](Digital-House.md)
+* [PointyPal](PointyPal.md)
+* [Family Trees](Family-Trees.md)
+* [Independent Greek Council](Independent-Greek-Council.md)
+* [Triangle I/O](Triangle-IO.md)
