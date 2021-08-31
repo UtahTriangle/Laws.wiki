@@ -16,8 +16,6 @@ The Utah Triangle Constitution defines the role of Chapter President in the foll
 
 ## Responsibilities
 
-[TODO]
-
 ## Previous Vice Presidents
 
 Advice from previous Vice Presidents are as follows:
